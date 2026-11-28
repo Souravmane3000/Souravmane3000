@@ -95,7 +95,7 @@ Signal is an autonomous AI system that collects, processes, evaluates, and organ
 * Iterated prompt engineering across multiple versions and used LangSmith traces for root-cause analysis.
 * Designed a dual-model architecture using GPT-4o and GPT-4o-mini.
 
-🔗 **Live:** https://signal-topaznu.vercel.app/
+🔗 **Live:** https://signal-topaz-nu.vercel.app/
 
 ---
 
